@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Item {{ item_id }} | IskoNek</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #fdf8f0; color: #2a2124;
+           margin: 0; display: flex; justify-content: center; padding-top: 80px; }
+    .box { background: #fff; border-top: 5px solid #e8b53c; border-radius: 12px;
+           padding: 40px; max-width: 420px; width: 100%; text-align: center;
+           box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+    h1 { color: #7a1f2b; margin: 0 0 8px; }
+    a { display: inline-block; margin-top: 20px; background: #7a1f2b; color: #fff;
+        padding: 10px 22px; border-radius: 8px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Item number {{ item_id }}</h1>
+    <p>IskoNek scholarship details will appear here.</p>
+    <a href="/">Back to home</a>
+  </div>
+</body>
+</html>

@@ -1,8 +1,5 @@
-from django.http import HttpResponse
+from django.http import HttpResponse, Http404
 from django.shortcuts import render
-
-def detail(request, item_id):
-    return HttpResponse(f"<h1>Item number {item_id}</h1>")
 
 def home(request):
     return render(request, 'scholarships/home.html')
@@ -14,3 +11,8 @@ def about(request):
         "opportunities and the sponsors who fund them.</p>"
         "<p><a href='/'>Back to home</a></p>"
     )
+
+def detail(request, item_id):
+    if item_id > 100:
+        raise Http404("Scholarship not found")
+    return render(request, 'scholarships/detail.html', {'item_id': item_id})
